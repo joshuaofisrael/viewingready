@@ -1,34 +1,21 @@
 # Viewing Ready
 
-> Viewing Ready is an independent UK reference on home staging, preparing a house or flat for viewings, rental furnishing budgets, furniture fire-safety rules for landlords, and furnished versus unfurnished yield. It is operated by Joshua Israel Ventures LLC. The site publishes guides and free browser tools. It does not take payments.
+> Viewing Ready publishes general home decoration and design advice, room-by-room inspiration, and UK guides on staging, viewings and rental furnishing. It is operated by Joshua Israel Ventures LLC. The site does not sell furniture or homeware. Where-to-buy links go to independent retailers. Viewing Ready has no liability for purchasing, design, sizing, quality, safety or decorating choices.
 
-## Main pages
+## Design
 
-- [Home](https://viewingready.com/): UK staging, viewing prep and rental furnishing hub.
-- [Guides](https://viewingready.com/guides/): Index of original UK property-prep guides.
-- [Tools](https://viewingready.com/tools/): Free calculator and viewing checklist.
-- [About](https://viewingready.com/about): Operator and purpose of the site.
-- [Contact](https://viewingready.com/contact/): Questions about UK home staging and furnishing services.
-- [Editorial policy](https://viewingready.com/editorial/): How guides are written and corrected.
-- [Privacy](https://viewingready.com/legal/privacy): Data collected by forms and analytics.
+- [Design examples](https://viewingready.com/design/)
+- [Living room layouts](https://viewingready.com/design/living-room)
+- [Bedroom layouts](https://viewingready.com/design/bedroom)
+- [Dining and kitchen layouts](https://viewingready.com/design/dining-kitchen)
+- [Home office layout](https://viewingready.com/design/home-office)
+- [Studio layouts](https://viewingready.com/design/studio)
+- [Colour and lighting](https://viewingready.com/design/colour-lighting)
+- [Image policy](https://viewingready.com/image-policy/)
 
-## Guides
+## Guides and tools
 
-- [Home staging in the UK](https://viewingready.com/guides/home-staging-uk)
-- [Room-by-room staging checklist](https://viewingready.com/guides/room-by-room-staging-checklist)
-- [Preparing a house for viewings](https://viewingready.com/guides/prepare-house-for-viewings)
-- [Preparing a flat for viewings](https://viewingready.com/guides/prepare-flat-for-viewings)
-- [Estate-agent photography preparation](https://viewingready.com/guides/estate-agent-photography-prep)
-- [Empty versus furnished viewings](https://viewingready.com/guides/empty-property-viewings)
-- [Small-space decluttering and lighting](https://viewingready.com/guides/small-space-decluttering-lighting)
-- [Kerb appeal](https://viewingready.com/guides/kerb-appeal-viewings)
-- [UK rental furnishing costs](https://viewingready.com/guides/rental-furnishing-costs-uk)
-- [Furnished versus unfurnished yield](https://viewingready.com/guides/furnished-vs-unfurnished-yield)
-- [Furniture fire safety 1988](https://viewingready.com/guides/furniture-fire-safety-1988)
-- [Landlord furnishing rules](https://viewingready.com/guides/landlord-furnishing-rules-uk)
-- [HMO furnishing](https://viewingready.com/guides/hmo-furnishing-uk)
-
-## Tools
-
-- [Rental furnishing budget calculator](https://viewingready.com/tools/rental-furnishing-budget-calculator)
-- [Pre-viewing and photography checklist](https://viewingready.com/tools/pre-viewing-checklist)
+- [Guides](https://viewingready.com/guides/)
+- [Tools](https://viewingready.com/tools/)
+- [Disclaimer](https://viewingready.com/legal/disclaimer)
+- [Contact](https://viewingready.com/contact/)
