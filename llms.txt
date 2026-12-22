@@ -1,56 +1,34 @@
 # Viewing Ready
 
-> Viewing Ready furnishes empty Tampa Bay rentals for stays of 30 days or more, within about 25 miles of IKEA Tampa (1103 N 22nd St, Tampa, Florida). It specifies, delivers and installs complete furniture packs that the owner keeps, for small landlords and independent property managers. It is quote only, with no public prices and no direct sales: clients send room dimensions and photos, and Viewing Ready emails a sample layout and a private quote.
-
-Viewing Ready is not a nightly short term rental or Airbnb staging service. It does not cover Miami or Orlando, and Pinellas beach towns such as St Pete Beach are outside the service. "Empty to ready to let in 7 days" is a target that depends on survey, stock and access, not a guaranteed date. Photos on the site are examples only; designs may vary. Contact is by the website forms, email or WhatsApp.
+> Viewing Ready is an independent UK reference on home staging, preparing a house or flat for viewings, rental furnishing budgets, furniture fire-safety rules for landlords, and furnished versus unfurnished yield. It is operated by Joshua Israel Ventures LLC. The site publishes guides and free browser tools. It does not take payments.
 
 ## Main pages
 
-- [Home](https://viewingready.com/): What Viewing Ready does, who it is for, the service area and how to get a quote.
-- [Furniture packages](https://viewingready.com/packages/): The five packs (Studio, 1 bed, 2 bed, 3 bed, Premium) and what each includes; pricing is by private quote only.
-- [Request a quote](https://viewingready.com/quote): Quote form asking for ZIP, pack size, room photos and room dimensions.
-- [Contact](https://viewingready.com/contact/): Contact form plus email and WhatsApp details.
-- [How it works](https://viewingready.com/how-it-works): The steps from enquiry and sample layout to order, delivery and install.
-- [FAQs](https://viewingready.com/faqs): Answers on timing, quotes, the service area, the legal entity, cancellations and stays of 30 days or more versus nightly rentals.
-- [For property managers](https://viewingready.com/for-property-managers): How independent property managers use white label packs for their landlords.
-- [About](https://viewingready.com/about): What Viewing Ready is, its service area and contact details.
+- [Home](https://viewingready.com/): UK staging, viewing prep and rental furnishing hub.
+- [Guides](https://viewingready.com/guides/): Index of original UK property-prep guides.
+- [Tools](https://viewingready.com/tools/): Free calculator and viewing checklist.
+- [About](https://viewingready.com/about): Operator and purpose of the site.
+- [Contact](https://viewingready.com/contact/): Questions about UK home staging and furnishing services.
+- [Editorial policy](https://viewingready.com/editorial/): How guides are written and corrected.
+- [Privacy](https://viewingready.com/legal/privacy): Data collected by forms and analytics.
 
-## Local service areas
+## Guides
 
-- [Furnished packs for Tampa owners, 30 days or more](https://viewingready.com/tampa-30-day-furnished): Owned packs for midterm, corporate, relocation and travelling clinician stays across Tampa Bay.
-- [South Tampa rental furnishing](https://viewingready.com/south-tampa-rental-furnishing): South Tampa, Hyde Park and Westshore rentals.
-- [St Petersburg rental furnishing](https://viewingready.com/st-petersburg-rental-furnishing): Downtown St Petersburg and Midtown rentals inside the radius; beach towns are out of scope.
-- [Brandon rental furnishing](https://viewingready.com/brandon-rental-furnishing): Brandon and nearby Hillsborough corridors.
-- [Riverview rental furnishing](https://viewingready.com/riverview-rental-furnishing): Riverview and south Hillsborough rentals.
-- [USF and New Tampa rental furnishing](https://viewingready.com/usf-new-tampa-rental-furnishing): rentals near USF, the north Tampa hospitals, New Tampa and Temple Terrace.
+- [Home staging in the UK](https://viewingready.com/guides/home-staging-uk)
+- [Room-by-room staging checklist](https://viewingready.com/guides/room-by-room-staging-checklist)
+- [Preparing a house for viewings](https://viewingready.com/guides/prepare-house-for-viewings)
+- [Preparing a flat for viewings](https://viewingready.com/guides/prepare-flat-for-viewings)
+- [Estate-agent photography preparation](https://viewingready.com/guides/estate-agent-photography-prep)
+- [Empty versus furnished viewings](https://viewingready.com/guides/empty-property-viewings)
+- [Small-space decluttering and lighting](https://viewingready.com/guides/small-space-decluttering-lighting)
+- [Kerb appeal](https://viewingready.com/guides/kerb-appeal-viewings)
+- [UK rental furnishing costs](https://viewingready.com/guides/rental-furnishing-costs-uk)
+- [Furnished versus unfurnished yield](https://viewingready.com/guides/furnished-vs-unfurnished-yield)
+- [Furniture fire safety 1988](https://viewingready.com/guides/furniture-fire-safety-1988)
+- [Landlord furnishing rules](https://viewingready.com/guides/landlord-furnishing-rules-uk)
+- [HMO furnishing](https://viewingready.com/guides/hmo-furnishing-uk)
 
-## Resources
+## Tools
 
-- [Resources hub](https://viewingready.com/resources/): Guides for Tampa landlords and property managers with public sources.
-- [What empty midterm Tampa rentals really cost landlords](https://viewingready.com/resources/tampa-midterm-vacancy-cost): Void day math using HUD, Census Bureau, FRED and Florida Realtors sources.
-- [Tampa mid term furnished rental checklist](https://viewingready.com/resources/tampa-midterm-furnished-checklist): A checklist for getting a unit ready to photograph, list and show for stays of 30 days or more.
-
-## Blog
-
-- [Blog index](https://viewingready.com/blog/): All notes for Tampa landlords and property managers.
-- [What actually makes a Tampa rental look rentable](https://viewingready.com/blog/2026-09-01-tampa-rent-ready): Why furnished photos matter for stays of 30 days or more.
-- [What to furnish first in a Tampa 30 day rental](https://viewingready.com/blog/2026-09-03-what-to-furnish-first): The order to furnish rooms in, from beds to decoration.
-- [What to send before we quote a Tampa furniture pack](https://viewingready.com/blog/2026-09-04-photos-before-quote): The photos and details needed for a useful quote.
-- [Should you furnish a Tampa rental before the tenant signs?](https://viewingready.com/blog/2026-09-07-furnish-before-listing): When furnishing before a signed tenant makes sense.
-- [Should a Tampa landlord own the furniture or keep leasing it?](https://viewingready.com/blog/2026-09-08-own-vs-lease-furniture): Owning a pack versus leasing furniture for each stay.
-- [How many void days does an empty Tampa midterm rental really cost?](https://viewingready.com/blog/2026-09-09-void-days-empty-tampa): A quick way to price empty days.
-- [What travelling nurses notice in a Tampa furnished rental](https://viewingready.com/blog/2026-09-11-travelling-nurses-tampa): What healthcare travellers look for in a listing.
-- [Why Tampa corporate housing guests skip empty rentals](https://viewingready.com/blog/2026-09-14-tampa-corporate-housing-empty): What corporate guests look for in a listing.
-- [What MacDill PCS arrivals notice in a Tampa furnished rental](https://viewingready.com/blog/2026-09-15-macdill-pcs-furnished-tampa): Off base housing needs of MacDill Air Force Base arrivals.
-- [Hillsborough rental registration from 2027: what 30 plus day landlords should know](https://viewingready.com/blog/2026-10-16-hillsborough-vacation-rental-registration): News, 16 October 2026. Hillsborough County short term vacation rental registration from 1 January 2027 in unincorporated areas such as Brandon and Riverview, and the Florida 30 day transient lodging line, with county and statute sources.
-- [USF visiting scholar housing: why empty Tampa rentals get skipped](https://viewingready.com/blog/2026-09-16-usf-visiting-scholars-tampa): USF visiting scholars near campus and Temple Terrace; why empty rentals get skipped.
-
-## Legal
-
-- [Legal pages](https://viewingready.com/legal/): Index of the legal pages for Viewing Ready.
-- [Terms](https://viewingready.com/legal/terms): Terms of service, including disclaimers, limitation of liability and Florida governing law.
-- [Cancellation and returns](https://viewingready.com/legal/cancellation): How cancellations and returns work under the written quote.
-- [Privacy](https://viewingready.com/legal/privacy): What data the site and forms collect, how it is used, and UK, EU and US privacy rights.
-- [Disclaimer](https://viewingready.com/legal/disclaimer): General information only, sample renders and photos, and no affiliate links or ads.
-- [Cookies](https://viewingready.com/legal/cookies): The single necessary cookie and visit counting.
-- [Complaints](https://viewingready.com/legal/complaints): How to raise a complaint and response times.
+- [Rental furnishing budget calculator](https://viewingready.com/tools/rental-furnishing-budget-calculator)
+- [Pre-viewing and photography checklist](https://viewingready.com/tools/pre-viewing-checklist)

@@ -1,13 +1,73 @@
-# Internal working files are never published (see /workspace/business/deploy_viewing_ready.py).
-# These rules also stop any stale edge copy from being served.
+# Internal working files are never published.
 /seo-log.md / 301
 /_build.py / 301
 /README.md / 301
 /GO-LIVE-CHECKLIST.md / 301
 /US-DRAFT-STATUS.md / 301
 /package.json / 301
-# Duplicates consolidated 7 Oct 2026 (Search Console duplicate notices)
+
+# Existing consolidations
 /contact /contact/ 301
 /contact.html /contact/ 301
 /payments /packages/ 301
 /payments.html /packages/ 301
+
+# Old Tampa sales and local pages -> closest UK guides
+/tampa-30-day-furnished /guides/landlord-furnishing-rules-uk 301
+/tampa-30-day-furnished.html /guides/landlord-furnishing-rules-uk 301
+/for-property-managers /guides/landlord-furnishing-rules-uk 301
+/for-property-managers.html /guides/landlord-furnishing-rules-uk 301
+/brandon-rental-furnishing /guides/rental-furnishing-costs-uk 301
+/brandon-rental-furnishing.html /guides/rental-furnishing-costs-uk 301
+/riverview-rental-furnishing /guides/hmo-furnishing-uk 301
+/riverview-rental-furnishing.html /guides/hmo-furnishing-uk 301
+/south-tampa-rental-furnishing /guides/furnished-vs-unfurnished-yield 301
+/south-tampa-rental-furnishing.html /guides/furnished-vs-unfurnished-yield 301
+/st-petersburg-rental-furnishing /guides/rental-furnishing-costs-uk 301
+/st-petersburg-rental-furnishing.html /guides/rental-furnishing-costs-uk 301
+/usf-new-tampa-rental-furnishing /guides/hmo-furnishing-uk 301
+/usf-new-tampa-rental-furnishing.html /guides/hmo-furnishing-uk 301
+
+# Old resources
+/resources/ /guides/ 301
+/resources /guides/ 301
+/resources/index.html /guides/ 301
+/resources/florida-30-day-rental-sales-tax /guides/landlord-furnishing-rules-uk 301
+/resources/florida-30-day-rental-sales-tax.html /guides/landlord-furnishing-rules-uk 301
+/resources/tampa-midterm-vacancy-cost /guides/furnished-vs-unfurnished-yield 301
+/resources/tampa-midterm-vacancy-cost.html /guides/furnished-vs-unfurnished-yield 301
+/resources/tampa-midterm-furnished-checklist /tools/pre-viewing-checklist 301
+/resources/tampa-midterm-furnished-checklist.html /tools/pre-viewing-checklist 301
+
+# Old blog
+/blog/ /guides/ 301
+/blog /guides/ 301
+/blog/index.html /guides/ 301
+/blog/2026-09-01-tampa-rent-ready /guides/home-staging-uk 301
+/blog/2026-09-01-tampa-rent-ready.html /guides/home-staging-uk 301
+/blog/2026-09-02-tampa-midterm-empty /guides/empty-property-viewings 301
+/blog/2026-09-02-tampa-midterm-empty.html /guides/empty-property-viewings 301
+/blog/2026-09-03-what-to-furnish-first /guides/rental-furnishing-costs-uk 301
+/blog/2026-09-03-what-to-furnish-first.html /guides/rental-furnishing-costs-uk 301
+/blog/2026-09-04-photos-before-quote /guides/estate-agent-photography-prep 301
+/blog/2026-09-04-photos-before-quote.html /guides/estate-agent-photography-prep 301
+/blog/2026-09-07-furnish-before-listing /guides/furnished-vs-unfurnished-yield 301
+/blog/2026-09-07-furnish-before-listing.html /guides/furnished-vs-unfurnished-yield 301
+/blog/2026-09-08-own-vs-lease-furniture /guides/landlord-furnishing-rules-uk 301
+/blog/2026-09-08-own-vs-lease-furniture.html /guides/landlord-furnishing-rules-uk 301
+/blog/2026-09-09-void-days-empty-tampa /guides/furnished-vs-unfurnished-yield 301
+/blog/2026-09-09-void-days-empty-tampa.html /guides/furnished-vs-unfurnished-yield 301
+/blog/2026-09-11-travelling-nurses-tampa /guides/rental-furnishing-costs-uk 301
+/blog/2026-09-11-travelling-nurses-tampa.html /guides/rental-furnishing-costs-uk 301
+/blog/2026-09-14-tampa-corporate-housing-empty /guides/empty-property-viewings 301
+/blog/2026-09-14-tampa-corporate-housing-empty.html /guides/empty-property-viewings 301
+/blog/2026-09-15-macdill-pcs-furnished-tampa /guides/landlord-furnishing-rules-uk 301
+/blog/2026-09-15-macdill-pcs-furnished-tampa.html /guides/landlord-furnishing-rules-uk 301
+/blog/2026-09-16-usf-visiting-scholars-tampa /guides/hmo-furnishing-uk 301
+/blog/2026-09-16-usf-visiting-scholars-tampa.html /guides/hmo-furnishing-uk 301
+/blog/2026-10-16-hillsborough-vacation-rental-registration /guides/landlord-furnishing-rules-uk 301
+/blog/2026-10-16-hillsborough-vacation-rental-registration.html /guides/landlord-furnishing-rules-uk 301
+/blog/2026-11-05-how-long-to-furnish-tampa-rental /guides/rental-furnishing-costs-uk 301
+/blog/2026-11-05-how-long-to-furnish-tampa-rental.html /guides/rental-furnishing-costs-uk 301
+/blog/2026-11-05-what-is-a-rental-furniture-pack /packages/ 301
+/blog/2026-11-05-what-is-a-rental-furniture-pack.html /packages/ 301
