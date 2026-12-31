@@ -11,3 +11,4 @@
 /contact.html /contact/ 301
 /payments /packages/ 301
 /payments.html /packages/ 301
+/scripts/* / 301
