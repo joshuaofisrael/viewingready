@@ -563,3 +563,34 @@ figure.photo-inline { margin: 1.4rem 0; }
 @media (min-width: 62rem) { .photo-grid-4 { grid-template-columns: repeat(4, 1fr); } }
 .photo-grid figure.photo img { aspect-ratio: 4 / 3; object-fit: cover; }
 .form-privacy { font-size: 0.85rem; color: var(--sage); margin: 0.6rem 0 1rem; }
+
+/* Room layout lookups */
+.measure { max-width: 40rem; }
+.answer-first {
+  background: var(--white);
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--brick);
+  padding: 0.85rem 1rem;
+  margin: 0 0 1.2rem;
+}
+.layout-diagram {
+  margin: 1.4rem 0;
+  padding: 0.75rem;
+  background: var(--white);
+  border: 1px solid var(--rule);
+}
+.layout-diagram svg { display: block; width: 100%; height: auto; }
+.layout-diagram figcaption,
+figcaption.source-line {
+  font-size: 0.82rem;
+  color: var(--sage);
+  margin: 0.5rem 0.2rem 0;
+}
+figcaption.source-line a { color: var(--sage); }
+.sources { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+.sources ol { padding-left: 1.2em; }
+.layout-index { columns: 1; margin: 0 0 1.4rem; }
+@media (min-width: 40rem) {
+  .layout-index { columns: 2; column-gap: 2rem; }
+  .layout-index li { break-inside: avoid; }
+}

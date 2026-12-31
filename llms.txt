@@ -24,6 +24,26 @@ Viewing Ready is not a nightly short term rental or Airbnb staging service. It d
 - [Riverview rental furnishing](https://viewingready.com/riverview-rental-furnishing): Riverview and south Hillsborough rentals.
 - [USF and New Tampa rental furnishing](https://viewingready.com/usf-new-tampa-rental-furnishing): rentals near USF, the north Tampa hospitals, New Tampa and Temple Terrace.
 
+## Room layout lookups
+
+- [Room layout index](https://viewingready.com/layouts/): One structured lookup page per room type and size, with sourced clearances and plan diagrams.
+- [Living room layout 12x14](https://viewingready.com/layouts/living-room-12x14): Walkway and sofa-to-table clearances for a 12×14 living room.
+- [Living room layout 12x16](https://viewingready.com/layouts/living-room-12x16): Clearance lookup for a 12×16 living room.
+- [Living room layout 14x16](https://viewingready.com/layouts/living-room-14x16): Clearance lookup for a 14×16 living room.
+- [Living room layout 15x18](https://viewingready.com/layouts/living-room-15x18): Clearance lookup for a 15×18 living room.
+- [Living room layout 10x12](https://viewingready.com/layouts/living-room-10x12): Clearance lookup for a 10×12 living room.
+- [Bedroom furniture layout 10x10](https://viewingready.com/layouts/bedroom-furniture-layout-10x10): IKEA US mattress footprints and leftover clearances in a 10×10 bedroom.
+- [Bedroom furniture layout 10x12](https://viewingready.com/layouts/bedroom-furniture-layout-10x12): Mattress footprint lookup for a 10×12 bedroom.
+- [Bedroom furniture layout 11x12](https://viewingready.com/layouts/bedroom-furniture-layout-11x12): Mattress footprint lookup for an 11×12 bedroom.
+- [Bedroom furniture layout 12x12](https://viewingready.com/layouts/bedroom-furniture-layout-12x12): Mattress footprint lookup for a 12×12 bedroom.
+- [Bedroom furniture layout 12x14](https://viewingready.com/layouts/bedroom-furniture-layout-12x14): Mattress footprint lookup for a 12×14 bedroom.
+- [Bedroom furniture layout 13x16](https://viewingready.com/layouts/bedroom-furniture-layout-13x16): Mattress footprint lookup for a 13×16 bedroom.
+- [Dining room layout 10x10](https://viewingready.com/layouts/dining-room-layout-10x10): NKBA seating clearances for a 10×10 dining room.
+- [Dining room layout 10x12](https://viewingready.com/layouts/dining-room-layout-10x12): NKBA seating clearances for a 10×12 dining room.
+- [Dining room layout 12x12](https://viewingready.com/layouts/dining-room-layout-12x12): NKBA seating clearances for a 12×12 dining room.
+- [Dining room layout 12x14](https://viewingready.com/layouts/dining-room-layout-12x14): NKBA seating clearances for a 12×14 dining room.
+- [Dining room layout 14x16](https://viewingready.com/layouts/dining-room-layout-14x16): NKBA seating clearances for a 14×16 dining room.
+
 ## Resources
 
 - [Resources hub](https://viewingready.com/resources/): Guides for Tampa landlords and property managers with public sources.
