@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140" role="img" aria-labelledby="leafTitle">
+  <title id="leafTitle">Maple leaf motif</title>
+  <path fill="#c45c26" d="M60 8c2 14 10 22 22 28-10 2-16 8-18 18 12-4 24-2 34 8-12 4-18 12-18 24 10 0 20 6 28 18-16-2-26 4-32 16 6 8 8 18 6 30-8-10-18-14-30-14v-72c-2 0-4 0-6 2v70c-12 0-22 4-30 14-2-12 0-22 6-30-6-12-16-18-32-16 8-12 18-18 28-18 0-12-6-20-18-24 10-10 22-12 34-8-2-10-8-16-18-18 12-6 20-14 22-28z"/>
+  <path fill="none" stroke="#8f3a14" stroke-width="3" d="M60 40v88"/>
+</svg>

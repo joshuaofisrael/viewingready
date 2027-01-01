@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Autumn hillside illustration</title>
+  <desc id="heroDesc">Original SVG illustration of layered hills in maple, gold, and sage tones under a soft sky.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d9e7ec"/>
+      <stop offset="55%" stop-color="#f3ebe0"/>
+      <stop offset="100%" stop-color="#e7d7b8"/>
+    </linearGradient>
+    <linearGradient id="hill1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3d5540"/>
+      <stop offset="100%" stop-color="#5f7a55"/>
+    </linearGradient>
+    <linearGradient id="hill2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c45c26"/>
+      <stop offset="55%" stop-color="#d4a03c"/>
+      <stop offset="100%" stop-color="#8f3a14"/>
+    </linearGradient>
+    <linearGradient id="hill3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b45324"/>
+      <stop offset="100%" stop-color="#6b3a22"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <circle cx="1280" cy="160" r="58" fill="#f2d59a" opacity="0.85"/>
+  <path d="M0 520 C180 460 320 490 480 500 C720 520 880 430 1100 455 C1280 475 1450 520 1600 490 L1600 900 L0 900 Z" fill="url(#hill1)" opacity="0.9"/>
+  <path d="M0 610 C220 560 400 600 620 590 C900 575 1050 640 1280 610 C1420 590 1520 620 1600 600 L1600 900 L0 900 Z" fill="url(#hill2)"/>
+  <path d="M0 720 C260 680 520 760 780 730 C1040 700 1260 780 1600 740 L1600 900 L0 900 Z" fill="url(#hill3)"/>
+  <g fill="#8f3a14" opacity="0.55">
+    <path d="M210 640 l12 -46 12 46 h-24z"/>
+    <path d="M250 650 l10 -38 10 38 h-20z"/>
+    <path d="M980 670 l14 -52 14 52 h-28z"/>
+    <path d="M1030 680 l11 -40 11 40 h-22z"/>
+    <path d="M1380 690 l13 -48 13 48 h-26z"/>
+  </g>
+  <g fill="#d4a03c" opacity="0.7">
+    <ellipse cx="420" cy="600" rx="26" ry="18"/>
+    <ellipse cx="460" cy="610" rx="18" ry="12"/>
+    <ellipse cx="1180" cy="630" rx="30" ry="16"/>
+  </g>
+</svg>
