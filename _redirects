@@ -1,13 +1,8 @@
-# Internal working files are never published (see /workspace/business/deploy_viewing_ready.py).
-# These rules also stop any stale edge copy from being served.
-/seo-log.md / 301
-/_build.py / 301
-/README.md / 301
-/GO-LIVE-CHECKLIST.md / 301
-/US-DRAFT-STATUS.md / 301
-/package.json / 301
-# Duplicates consolidated 7 Oct 2026 (Search Console duplicate notices)
+# Related canonicalizations only (410 Gone for retired décor URLs is in functions/_middleware.js)
 /contact /contact/ 301
 /contact.html /contact/ 301
-/payments /packages/ 301
-/payments.html /packages/ 301
+/about.html /about 301
+/faqs.html /faqs 301
+/legal /legal/ 301
+/tools /tools/ 301
+/image-policy /image-policy/ 301

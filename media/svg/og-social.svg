@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="ogTitle">
+  <title id="ogTitle">Viewing Ready</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3d5540"/>
+      <stop offset="45%" stop-color="#c45c26"/>
+      <stop offset="100%" stop-color="#d4a03c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <text x="80" y="280" fill="#f7f3ea" font-family="Georgia, serif" font-size="96" font-weight="700">Viewing Ready</text>
+  <text x="80" y="360" fill="#f7f3ea" font-family="Georgia, serif" font-size="42">When and where to see peak color</text>
+</svg>

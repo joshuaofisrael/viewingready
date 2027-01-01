@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="bloomTitle">
+  <title id="bloomTitle">Wildflower blossom motif</title>
+  <circle cx="80" cy="80" r="18" fill="#d4a03c"/>
+  <g fill="#c9786a">
+    <ellipse cx="80" cy="36" rx="22" ry="30"/>
+    <ellipse cx="80" cy="124" rx="22" ry="30"/>
+    <ellipse cx="36" cy="80" rx="30" ry="22"/>
+    <ellipse cx="124" cy="80" rx="30" ry="22"/>
+    <ellipse cx="48" cy="48" rx="24" ry="20" transform="rotate(-45 48 48)"/>
+    <ellipse cx="112" cy="48" rx="24" ry="20" transform="rotate(45 112 48)"/>
+    <ellipse cx="48" cy="112" rx="24" ry="20" transform="rotate(45 48 112)"/>
+    <ellipse cx="112" cy="112" rx="24" ry="20" transform="rotate(-45 112 112)"/>
+  </g>
+  <circle cx="80" cy="80" r="10" fill="#f7f3ea"/>
+</svg>
