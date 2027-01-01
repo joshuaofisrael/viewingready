@@ -385,6 +385,13 @@ form textarea { min-height: 7rem; }
   font-size: 0.75rem;
 }
 
+.site-footer ul a {
+  display: inline-block;
+  padding: 0.2rem 0;
+  min-height: 24px;
+  line-height: 1.4;
+}
+
 .cookie-banner {
   position: sticky;
   bottom: 0;
@@ -395,6 +402,31 @@ form textarea { min-height: 7rem; }
 }
 .cookie-banner p { margin: 0 0 0.6rem; font-size: 0.88rem; max-width: 46rem; }
 .cookie-banner[hidden] { display: none; }
+.cookie-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  align-items: center;
+}
+.cookie-actions .btn,
+.cookie-actions .btn-secondary {
+  min-width: 9.5rem;
+  text-align: center;
+}
+.btn-secondary {
+  display: inline-block;
+  border: 1px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+  padding: 0.55rem 1rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+.btn-secondary:hover {
+  background: #f3efe6;
+}
 
 .legal-doc h2 { font-family: "Source Serif 4", Georgia, serif; }
 .legal-doc li { margin-bottom: 0.35rem; }
